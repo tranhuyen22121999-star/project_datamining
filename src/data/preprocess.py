@@ -5,6 +5,7 @@ PhoBERT dùng văn bản đã tách từ, giữ stopwords, không gắn thẻ ph
 Phụ trách: Người A.
 """
 
+
 import json
 import re
 from functools import lru_cache
@@ -43,6 +44,8 @@ def clean_text(text):
     """
     teencode, emoji, _ = _load_resources()
     text = normalize_unicode(text)
+    # Loại URL trước các bước khác để chúng không làm hỏng link
+    text = re.sub(r"(?:https?://|www\.)\S+", " ", text)
     # Ký hiệu mà UIT-VSFC đã mã hóa thành chữ: 8doubledot30, 9dot5, wzjwz123
     text = re.sub(r"(?<=\d)doubledot(?=\d)", ":", text)
     text = re.sub(r"(?<=\d)dot(?=\d)", ".", text)

@@ -1,7 +1,8 @@
 """Nạp UIT-VSFC và bộ Shopee/Tiki. Hai bộ luôn được nạp riêng, không gộp khi huấn luyện.
 
 """
-from importlib.resources import path
+
+
 import json
 from pathlib import Path
 import unicodedata
@@ -66,6 +67,8 @@ def load_uit_vsfc(split):
     expected = raw["Sentiment"].str.lower().map(names)
     if not raw["Encoded_sentiment"].isin(LABEL_IDS.values()).all():
         raise ValueError(f"Có mã nhãn lạ trong tập {split}") 
+    if not expected.eq(raw["Encoded_sentiment"]).all():
+        raise ValueError(f"Nhãn chữ và mã nhãn không khớp trong tập {split}")
     return pd.DataFrame(
         {
             "id": [f"{split}_{i:05d}" for i in range(len(raw))],

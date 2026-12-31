@@ -1,0 +1,5 @@
+﻿cluster,size,keywords,examples
+0,1207,"hiểu, dễ, dạy, giảng, nhiệt_tình, thầy, khó, rất","['thầy dạy nhiệt tình , rất dễ hiểu .', 'thầy dạy rất nhiệt tình dễ hiểu .', 'thầy rất nhiệt tình , dạy dễ hiểu .']"
+1,6043,"nhiều, hơn, nên, cần, cho, bài_tập, có, chưa","['nên cho nhiều bài tập hơn .', 'nên có nhiều bài tập hơn !', 'nên có bài tập nhiều hơn !']"
+2,1589,"không, NEG_có, được, gì, sinh_viên, em, làm, nhưng","['không có gì làm em không hài lòng cả .', 'em không có gì thắc mắc .', 'em không có gì không hài lòng .']"
+3,2587,"nhiệt_tình, rất, thầy, dạy, tận_tâm, cô, hay, giảng_dạy","['cô dạy rất tận tâm nhiệt tình .', 'thầy dạy rất hay , nhiệt tình .', 'thầy cô dạy rất hay .']"

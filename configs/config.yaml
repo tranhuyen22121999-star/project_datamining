@@ -1,0 +1,12 @@
+# Cấu hình chung
+seed: 42
+labels: {0: negative, 1: neutral, 2: positive}  # kiểm tra lại mã nhãn khi tải dữ liệu
+paths:
+  uit_vsfc: data/raw/uit-vsfc
+  ecommerce: data/raw/ecommerce_reviews
+  processed: data/processed
+  models: models
+  reports: reports
+phobert: {name: vinai/phobert-base, max_length: 256, batch_size: 16, lr: 2.0e-5, epochs: 4}
+bilstm: {hidden_size: 128, batch_size: 64, lr: 1.0e-3, epochs: 10}
+mining: {min_support: 0.01, min_confidence: 0.6, n_clusters: 4}

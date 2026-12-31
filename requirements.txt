@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+underthesea
+mlxtend
+torch
+transformers
+gensim
+fastapi
+uvicorn
+streamlit
+requests
+pyyaml
+pytest
+jupyter
